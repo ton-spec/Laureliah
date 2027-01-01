@@ -1,5 +1,3 @@
-# Laureliah
-Laureliah: a free offline app for learning music notation, by ElimuTechy. For Android, Windows and Linux.
 # Laureliah Music Lab
 
 A free offline app by ElimuTechy for practical, interactive learning of music notation. For teachers, parents and learners, from ECDE to higher studies.
