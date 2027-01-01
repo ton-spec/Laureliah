@@ -22,7 +22,7 @@ A free offline app by ElimuTechy for practical, interactive learning of music no
 - **Android:** open the file and allow installation from this source. If you have an older copy, save your work and uninstall it first.
 - **Windows:** double-click the file. Windows may warn of an unknown publisher.
 - **Linux:** `sudo apt install ./laureliah_amd64.deb`
-
+© 2027 Tonny Wanjala Mulati. All rights reserved.
 ## Terms
 For educational purposes only. Not to be used against the will of Yahweh GOD. Acknowledge the author.
 
